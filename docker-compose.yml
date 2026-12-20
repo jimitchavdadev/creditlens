@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: creditlens-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-creditlens}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-creditlens_dev_password}
+      POSTGRES_DB: ${POSTGRES_DB:-creditlens}
+    ports:
+      - "15605:5432"

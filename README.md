@@ -1,10 +1,10 @@
 # CreditLens: Explainable Credit Assessment
 
-CreditLens provides transparent, reviewable credit-risk assessment with feature validation, model registry tracking, risk banding, Shapley feature attributions, cohort fairness monitoring, and mandatory-rationale human overrides.
+CreditLens provides authenticated, reviewable credit-risk assessment with strict Pydantic/DB validation, model registry tracking, risk banding, linear Shapley feature attributions, cohort fairness parity monitoring (4/5ths disparate-impact ratio), and RBAC-enforced human overrides with full audit logs.
 
 ## Technology Stack
 - **Frontend**: React 19, Vite 6, TypeScript
-- **Backend**: FastAPI, Python 3.14, scikit-learn, Pandas, PostgreSQL 16 (`15605`), Pytest
+- **Backend**: FastAPI, Python 3.14, scikit-learn, Pandas, PyJWT, PostgreSQL 16 (`15605`), Pytest
 
 ## Quick Start
 ```bash
@@ -16,3 +16,8 @@ cd backend && python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 cd ../frontend && npm install && npm run dev   # http://127.0.0.1:13205
 ```
+
+## Demo Credentials (when `SEED_DEMO_ON_START=true`)
+- **Underwriter** (score + override): `underwriter@creditlens.local` / `Underwriter123!`
+- **Analyst** (score + read-only): `analyst@creditlens.local` / `Analyst123!`
+- **Admin** (full access): `admin@creditlens.local` / `Admin123!`

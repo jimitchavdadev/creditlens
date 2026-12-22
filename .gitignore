@@ -1,7 +1,11 @@
 .env
 *.log
+*.db
+.coverage
 backend/.venv/
-backend/__pycache__/
-backend/.pytest_cache/
+**/__pycache__/
+*.pyc
+**/.pytest_cache/
 frontend/node_modules/
 frontend/dist/
+test-results/
